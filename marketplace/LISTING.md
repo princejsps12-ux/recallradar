@@ -82,7 +82,7 @@ All 28 are in [`marketplace/screenshots/`](screenshots/), in this order (the fir
 22. `18-all-tasks-created-light.jpg`: Every device that needs action already has a task.
 23. `19-no-devices-need-action-light.jpg`: Nothing matches an open recall.
 24. `20-jira-task-created.png`: (demo site) The task RecallRadar created: ward, device, why it matched, the recall, the FDA links and a due date from the recall class.
-25. `21-rovo-chat-answer.png`: (demo site) Rovo chat: "Which Cath Lab devices have open Class I recalls?", answered from the saved check with the recall numbers and device ids cited.
+25. `21-rovo-chat-answer.png`: (demo site, 22 Nov) Rovo chat about the Cath Lab: one entry per device ("Impella Controller (demo-012)": recalls by class, exact and likely, the recall numbers listed underneath), the next action first ("9 tasks are still needed; shall I preview them?") and the saved check it is based on.
 26. `22-rovo-chat-task-preview.png`: (demo site) Rovo chat: the preview that ends "Shall I create these 5 tasks?" (nothing is created until the person confirms).
 27. `23-confluence-recall-page.png`: (demo site) The Confluence recall page with the affected-devices table and the live Jira task card.
 28. `08-loading-state-light.jpg`: The loading skeleton (for the README, not the gallery).
