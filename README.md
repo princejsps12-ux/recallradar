@@ -8,7 +8,7 @@ A Forge app for hospital teams. It compares **FDA medical device recalls** ([ope
 
 ![The RecallRadar dashboard: about 25 of the 30 demo devices need action, the most urgent first](marketplace/screenshots/01-dashboard-overview-light.jpg)
 
-*Screenshots come from the app with invented demo data (25 devices, 68 tasks). On a live site the counts follow the day's FDA data, so they move a little from day to day.*
+*The screenshots come from the app's preview with invented demo data (25 devices, 68 tasks). On the live demo site the same 30 demo devices gave 26 devices and 70 tasks on 7 Dec 2026 (the numbers in the video): the counts follow the day's FDA data.*
 
 It runs as a Jira dashboard and issue panel, as a **Rovo agent**, as **MCP tools** for other agents, and it reads **teams from the Teamwork Graph** (read-only) to say who handles a ward.
 
@@ -69,11 +69,11 @@ Node 22+ and the Forge CLI. `npm install`, `npm test` (unit tests, no network), 
 - **What leaves Atlassian.** Only searches to `api.fda.gov` that contain manufacturer and model names and the UDI-DIs (device identifiers) of your devices. For that reason the app is **not** eligible for "Runs on Atlassian".
 - **Acts as the person.** Tasks, pages and Teamwork Graph reads run as the signed-in user, so their permissions apply. The one exception is the **daily alert**, which has no signed-in person and acts as the app itself in the project an administrator chose (checked when the choice is saved). The Teamwork Graph is only read, never written.
 - **No certification claims.** This README does not claim HIPAA or any other certification.
-- Draft [privacy policy](https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/PRIVACY.md) and [terms](https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/TERMS.md).
+- [Privacy policy](https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/PRIVACY.md) and draft [terms](https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/TERMS.md).
 
 ## Support
 
-- Support contact: Prince Pandey, princejsps12@gmail.com (see [`marketplace/SUBMIT.md`](marketplace/SUBMIT.md)).
+- Support: open an issue at https://github.com/princejsps12-ux/recallradar/issues.
 - Tests: `npm test` runs the unit tests with no network or extra packages.
 - For Forge platform help see [Get help](https://developer.atlassian.com/platform/forge/get-help/).
 

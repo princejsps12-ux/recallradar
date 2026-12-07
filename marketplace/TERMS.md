@@ -10,4 +10,4 @@ _Last updated: 18 November 2026. Draft for the app owner to review (ideally with
 6. **Availability.** The app depends on Atlassian Forge and openFDA, both of which have limits and outages. It is provided "as is", without warranty, to the extent the law allows.
 7. **Liability.** To the extent the law allows, the owner is not liable for losses arising from use of, or inability to use, the app.
 8. **Changes.** These terms may change; continued use means acceptance.
-9. **Contact.** Prince Pandey, princejsps12@gmail.com
+9. **Contact.** Prince Pandey, https://github.com/princejsps12-ux/recallradar/issues

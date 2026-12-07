@@ -69,3 +69,12 @@ npm-debug.log*
 
 # Atlassian Sans fetched for screenshots (scripts/preview/font.cjs): not ours, never committed
 scripts/preview/.cache/
+
+# Internal working files: kept outside the repository in ~/Documents/recallradar-private/
+# (review notes, plans, the video recording script, the Marketplace submission checklist, AI-assistant instructions)
+docs/internal/
+docs/VIDEO_SCRIPT.md
+marketplace/SUBMIT.md
+CLAUDE.md
+AGENTS.md
+*-E

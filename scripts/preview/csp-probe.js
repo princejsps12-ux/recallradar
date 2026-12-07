@@ -1,6 +1,6 @@
 // Which ways of styling a page survive the preview's content security policy (the same one the Forge iframe applies:
 // no 'unsafe-inline' for styles)? Open /csp-probe.html. Each row is applied or not, with the violations the browser
-// reported. This is the evidence behind the "legacy Atlaskit Button and Pagination render unstyled" note in CLAUDE.md.
+// reported. This is the evidence that the legacy Atlaskit Button and Pagination render unstyled inside Jira.
 (function () {
   'use strict';
   const RED = 'rgb(255, 0, 0)';

@@ -25,7 +25,7 @@ A match is built from facts, each checked on its own:
 3. **Model**: the device's model number is written in the recall's product description or code info.
 4. **Lot/serial**: this unit's number is listed in the recall's code info, falls inside a **serial range** the recall states (`serial numbers 1000 through 1500`, `serial number < 2224`), or the recall says it covers *all* units.
 
-Each (device, recall) pair gets **at most one result: the strongest rule that applies**. The code is in [`src/matching.js`](src/matching.js); each rule is explained next to the code that implements it.
+Each (device, recall) pair gets **at most one result: the strongest rule that applies**. The code is in [`src/matching.js`](../src/matching.js); each rule is explained next to the code that implements it.
 
 | Confidence | Rule | Needs | Why we trust it this much |
 | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ A Forge UI function is cut off at 25 seconds and a cold check takes 10 to 15 sec
 
 ## Creating tasks
 
-Every **exact** or **likely** match can become a Jira task. **Possible** matches never do: they are weak (same maker and kind of device, or a model number from a different firm), and a task for each would bury the team in noise. The code is in [`src/taskRules.js`](src/taskRules.js) (what a task looks like), [`src/taskService.js`](src/taskService.js) (creating without duplicates) and [`src/jiraClient.js`](src/jiraClient.js) (the three Jira calls).
+Every **exact** or **likely** match can become a Jira task. **Possible** matches never do: they are weak (same maker and kind of device, or a model number from a different firm), and a task for each would bury the team in noise. The code is in [`src/taskRules.js`](../src/taskRules.js) (what a task looks like), [`src/taskService.js`](../src/taskService.js) (creating without duplicates) and [`src/jiraClient.js`](../src/jiraClient.js) (the three Jira calls).
 
 **What a task contains**
 
@@ -86,7 +86,7 @@ RecallRadar reads from the Teamwork Graph as the signed-in person, and never wri
 | `create_recall_page` | Writes a **Confluence page per open recall** (see below). The dashboard's **...** menu item **Create Confluence pages** runs the same code. |
 | `who_handles_ward` | Which **Teamwork Graph** team handles a ward, who is in it, and who to suggest. Read-only; if the ward has no team it says so and never guesses. |
 
-Each action is an `action` module (a reusable Rovo action other agents can call) and all six are grouped in one `rovo:skill`, `recall-triage` ([`skills/recall-triage/SKILL.md`](../skills/recall-triage/SKILL.md)). The logic is in [`src/agentTools.js`](src/agentTools.js) (pure, unit tested); [`src/rovoActions.js`](src/rovoActions.js) is the thin Forge handler layer.
+Each action is an `action` module (a reusable Rovo action other agents can call) and all six are grouped in one `rovo:skill`, `recall-triage` ([`skills/recall-triage/SKILL.md`](../skills/recall-triage/SKILL.md)). The logic is in [`src/agentTools.js`](../src/agentTools.js) (pure, unit tested); [`src/rovoActions.js`](../src/rovoActions.js) is the thin Forge handler layer.
 
 **Starter questions** on the agent: "Which Cath Lab devices have open Class I recalls?", "Do any of our devices match an FDA recall?", "Is the device with serial 50003704 affected by a recall?", "Explain the most urgent recall in plain English", "Create tasks for the Class I recalls in the Cath Lab". (The demo hospital's Class I recalls are in the Cath Lab and Respiratory; its ICU devices have none, so the first starter would answer "none" there.)
 

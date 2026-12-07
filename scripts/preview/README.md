@@ -37,7 +37,7 @@ an exact size, so a phone width is a phone-width layout.
 | `axe` | `1` | Loads axe-core into the page (the check script uses this) |
 | `duration` | ms | How long a started check takes (default 5000) |
 
-`/csp-probe.html` shows which ways of styling survive the policy (the evidence behind the note in `CLAUDE.md`).
+`/csp-probe.html` shows which ways of styling survive the policy (the evidence for why the app uses only Atlaskit components that ship their CSS as a stylesheet).
 
 ## The states
 

@@ -91,7 +91,7 @@ All 28 are in [`marketplace/screenshots/`](screenshots/), in this order (the fir
 
 | Field | Value |
 | --- | --- |
-| Support contact | Prince Pandey, princejsps12@gmail.com |
+| Support contact | Prince Pandey, https://github.com/princejsps12-ux/recallradar/issues (the support email is entered in the vendor profile, not here) |
 | Privacy policy URL | https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/PRIVACY.md |
 | Terms URL | https://github.com/princejsps12-ux/recallradar/blob/main/marketplace/TERMS.md |
 | Documentation | https://github.com/princejsps12-ux/recallradar/blob/main/README.md |
