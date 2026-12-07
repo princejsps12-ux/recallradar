@@ -1,5 +1,7 @@
 # RecallRadar: 4:30 demo video script
 
+**The recorded video: [https://youtu.be/l23Pbz3uTGY](https://youtu.be/l23Pbz3uTGY) (4:31).** It follows this script; in the recording scene 6 starts with the Rovo chat already open.
+
 Target length **4:30**. About 430 spoken words in the table at a calm pace (140 words a minute). Every scene says what is on screen, the exact
 clicks, and the words to say. Record the screen at 1440 x 900, light theme, browser zoom 100 %, notifications off.
 

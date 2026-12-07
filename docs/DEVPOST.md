@@ -15,6 +15,10 @@ FDA device recalls, matched to your devices, with proof, in Jira
 
 RecallRadar compares FDA medical device recalls with the devices a hospital owns, says how sure each match is and why, and turns every match into a Jira task due by the recall's class.
 
+## Video demo link
+
+https://youtu.be/l23Pbz3uTGY (4:31)
+
 ## Inspiration
 
 A device recall can mean serious harm or death. When the FDA recalls an infusion pump, a ventilator or a heart pump, the hospital that owns one has to find it: the right maker, the right model, and often the right serial number or lot, among thousands of devices. Clinical engineering teams do that by hand, from spreadsheets, against a feed that changes every week. A missed match is a patient-safety risk; a slow one is a compliance problem.
@@ -69,6 +73,7 @@ Atlassian Forge, Forge Custom UI, React, Atlaskit, Rovo agents and actions, Forg
 
 ## Try it out
 
+- Demo video (4:31): https://youtu.be/l23Pbz3uTGY
 - Code: https://github.com/princejsps12-ux/recallradar
 - Install link and a ten-minute walkthrough: the README, section "Judge path (2 minutes)". The link opens the **production** distribution of the app ("Get app", then pick the site).
 - Demo hospital: open **Apps**, **RecallRadar**, **Load demo hospital**. No account elsewhere is needed; Rovo and Confluence are optional.
