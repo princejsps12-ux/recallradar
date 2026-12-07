@@ -110,7 +110,7 @@ RecallRadar **reads** the Teamwork Graph (four queries, as the signed-in person,
 
 ### Best Marketplace published app
 
-RecallRadar is prepared for the Atlassian Marketplace: listing text, 28 screenshots, an icon, a final privacy policy, terms, documentation and security notes are in the repository (`marketplace/`), the scopes are trimmed to what the code calls (a test fails if they drift), and the production app is distributed by install link. Listing status: [fill in once submitted, with the Marketplace link].
+RecallRadar is prepared for the Atlassian Marketplace: listing text, 28 screenshots, an icon, a final privacy policy, terms, documentation and security notes are in the repository (`marketplace/`), the scopes are trimmed to what the code calls (a test fails if they drift), and the production app is distributed by install link. It is listed as a **paid** app: Atlassian allows only paid listings for multi-app Forge apps (Jira required, Confluence optional), and keeping one installation for Jira, Confluence and Rovo Home mattered more than a free price. Listing status: [fill in once submitted, with the Marketplace link].
 
 ## Notes for the judges
 
