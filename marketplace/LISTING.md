@@ -31,6 +31,8 @@ Hospitals track thousands of devices, and FDA publishes new device recalls every
 - **Tracked to closure.** Jira's status of every task is shown next to it, and a **Progress** tab says how much is done: the overall share resolved, then each open recall (Class I first) and each ward, with tasks to do, in progress and done and the devices that still have no task.
 - **UDI-DI and serial-range matching.** The strongest match is by the device identifier printed on the label (a GS1 UDI-DI), read from the many shapes recalls use; recalls that describe affected units as a range ("serial numbers 1000 through 1500", "serial number < 2224") are understood too. The matching is **measured** on 3,438 labeled pairs from 48 real recalls, including recalls that name several products and recalls that leave units out (exact is right 100.0% of the time on that set; the numbers, every miss and the limits are published in the documentation, and the labels are the developer's, not a field measurement).
 - **Who owns the ward, and how busy they are.** In a device's details, **Who handles this ward** shows the team, the Jira project it works in and who leads it, and each person's open work, read from the Teamwork Graph (read-only, when you open it, never stored).
+- **Devices from JSM Assets.** Read your device list straight from an Assets object type (read-only, as you): attribute names such as Manufacturer, Model Number, Serial Number and Location are matched to RecallRadar's fields, with the same preview as a paste.
+- **Routed to the team that owns the ward.** A task for a ward that has a Teamwork Graph team carries that team's label, and is escalated when the team already has 10 open RecallRadar tasks.
 - **Import with a preview.** Paste a spreadsheet of up to 1,000 devices and see how each of your columns was understood and the first rows, with line-numbered problems, before anything is imported. Re-pasting in another order keeps each device's tasks on the right device.
 
 **How sure, and why**
@@ -98,10 +100,10 @@ All 28 are in [`marketplace/screenshots/`](screenshots/), in this order (the fir
 
 ## Data and security notes (for the listing's security questionnaire)
 
-- **What is stored** (Forge storage, `storage:app`, inside Atlassian's infrastructure): the device list (name, type, manufacturer, model, serial/lot, ward), the latest saved check result (deleted after at most 24 hours), the ward-to-team mapping (team id and name), and short-lived task and preview guards (deleted when they expire). **No patient data and no Atlassian account ids, names or emails are stored.**
+- **What is stored** (Forge storage, `storage:app`, inside Atlassian's infrastructure): the device list (name, type, manufacturer, model, serial/lot, UDI-DI, ward), the latest saved check result (deleted after at most 24 hours), the ward-to-team mapping (team id and name), and short-lived task and preview guards (deleted when they expire). **No patient data and no Atlassian account ids, names or emails are stored.**
 - **What leaves Atlassian**: only searches to `api.fda.gov` containing manufacturer and model names and UDI-DIs from the device list. Nothing else is sent anywhere.
 - **Teamwork Graph**: read-only; four queries (a user's teams, a team's members, the Jira projects a team works in with their lead, the work assigned to a person), run as the signed-in person. Nothing is written to the graph.
-- **Permissions and why**: see the "Permissions" table in the README. Jira work and Confluence page scopes act as the signed-in person. No unused scopes are declared (the Assets scopes were removed until an Assets import exists).
+- **Permissions and why**: see the "Permissions" table in the README. Jira work and Confluence page scopes act as the signed-in person. No unused scopes are declared, and a unit test fails if the manifest and the code drift apart. The Assets scopes (`read:cmdb-object:jira`, `read:cmdb-schema:jira`, `read:cmdb-type:jira`, `read:cmdb-attribute:jira`, `read:servicedesk-request`) are only used to READ an Assets object type the person chooses, as that person.
 - **No claim of HIPAA or other certification** is made here. Do not add one unless it is true for your organisation.
 - Output written to Jira and Confluence is built on the server from saved data, and every piece of FDA or hospital text is escaped before it goes into a Confluence page.
 
@@ -109,6 +111,6 @@ All 28 are in [`marketplace/screenshots/`](screenshots/), in this order (the fir
 
 - Each search reads up to 100 matching recalls from the last three years, 25 at a time; a search that still has more is capped and older recalls may be missing.
 - openFDA allows about 1,000 anonymous requests a day per IP; a check of the 30-device demo hospital uses about two dozen, a longer list uses more (about one search per manufacturer, per five models and per five UDI-DIs), which is why results are saved for 6 hours. An optional openFDA API key raises the allowance to 120,000 a day.
-- External MCP clients were not tested end to end.
+- MCP: the read-only tools were run from Claude Desktop on a demo site; creating a task over MCP was not tried from an external client.
 
 **About the screenshots.** `01` to `19` are generated from the app with invented demo data (`npm run shots`), so their counts agree with each other (for example 25 devices need action). `20` to `23` were taken live on a Forge demo site with its own data (for example one Cath Lab device with six Class I recalls), so their numbers differ from the generated ones. Both show the real app and its real behaviour.

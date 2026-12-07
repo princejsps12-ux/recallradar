@@ -5,7 +5,7 @@ The honest list, by date. Back to the [README](../README.md).
 ## What was and was not verified
 
 - Verified: the module and the single-task action deploy and pass Forge's linter, the three tools are unit tested, the same actions work in Rovo chat on the demo site, and the admin page (steps above) shows the app at the new version with the **Tools** switch, *Disabled* until an admin chooses to enable it.
-- **Not verified:** a real external client connection (Claude Desktop, Claude Code). It needs a site admin to switch the tools on and an interactive OAuth sign-in, so it has not been run. Step-by-step instructions for a live demo are in [`docs/mcp-demo.md`](mcp-demo.md). The Claude Desktop steps are the standard remote-MCP setup rather than something Atlassian documents for Forge apps, so treat them as untested.
+- **Verified with a real external client (8 Dec 2026):** On 8 Dec 2026 Claude Desktop was connected to the development app on the demo site (admin switch on, OAuth sign-in) and asked "Are any of our infusion pumps recalled?": it called `list_open_recalls` and answered with real recall numbers and device ids (scene 7 of the [demo video](https://youtu.be/l23Pbz3uTGY)). `create_remediation_task` over MCP was not run. Step-by-step instructions are in [`docs/mcp-demo.md`](mcp-demo.md). Claude Code and other clients were not tried.
 - Rovo shows its own "Please review" card for `CREATE` actions in chat; whether external clients get an equivalent prompt is up to the client.
 
 ## The 17 Nov 2026 additions (UDI-DI and serial-range matching, task progress, daily alerts, ward ownership from the graph, import preview)

@@ -73,4 +73,4 @@ Optional, for better answers: add the skill file `integrations/claude/recallrada
 
 ## What was and was not tested
 
-The tools were tested through the Rovo agent on the demo site and in unit tests. **A real Claude Desktop connection was not tested** by the assistant (it needs the admin switch and your interactive consent). Please tell me what you see at each step if anything differs.
+The tools were tested through the Rovo agent on the demo site and in unit tests. On 8 Dec 2026 Claude Desktop was connected to the development app on the demo site (admin switch on, OAuth sign-in) and asked "Are any of our infusion pumps recalled?": it called `list_open_recalls` and answered with real recall numbers and device ids (scene 7 of the demo video, https://youtu.be/l23Pbz3uTGY). `create_remediation_task` over MCP was not run.
