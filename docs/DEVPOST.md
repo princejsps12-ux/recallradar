@@ -108,10 +108,6 @@ The same tools are exposed through a **`rovo:mcp` module**, so any MCP client ca
 
 RecallRadar **reads** the Teamwork Graph (four queries, as the signed-in person, nothing written and nothing about a person stored) and uses it to decide where recall work goes. Each hospital ward is mapped to an Atlassian team; **every new task for that ward is routed to the team** (a team label and an "Owning team" line), and **escalated** (an extra label and an explanation) when the team already holds 10 open RecallRadar tasks, counting the tasks planned in the same batch. In a device's details, **Who handles this ward** shows the team, the Jira project it works in and its lead, and each member's open work; the suggested assignee is the member with the fewest open RecallRadar tasks, and nobody is assigned unless a person says yes. The Rovo agent answers "Who handles the Cath Lab?" from the same graph. Routing was verified live (a Cath Lab task carried the team label); shown in scene 8 of the video.
 
-### Best Marketplace published app
-
-RecallRadar is prepared for the Atlassian Marketplace: listing text, 28 screenshots, an icon, a final privacy policy, terms, documentation and security notes are in the repository (`marketplace/`), the scopes are trimmed to what the code calls (a test fails if they drift), and the production app is distributed by install link. It is listed as a **paid** app: Atlassian allows only paid listings for multi-app Forge apps (Jira required, Confluence optional), and keeping one installation for Jira, Confluence and Rovo Home mattered more than a free price. Listing status: [fill in once submitted, with the Marketplace link].
-
 ## Notes for the judges
 
 - **Not eligible for "Runs on Atlassian".** The app calls api.fda.gov, so it declares that egress.
